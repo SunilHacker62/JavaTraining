@@ -1,0 +1,9 @@
+package Interface;
+
+public class interCls2 extends InterCls {
+	
+	public void insideinterface() {
+		System.out.println("interface method");
+	}
+
+}

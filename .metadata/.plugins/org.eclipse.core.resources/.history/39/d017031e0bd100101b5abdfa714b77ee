@@ -1,0 +1,18 @@
+package Collections;
+
+import java.util.ArrayList;
+
+public class ArrayLiist {
+	
+	public static void main(String[] args) {
+		ArrayList<String> list = new ArrayList<>();
+		
+		list.add("apple");
+		list.add("banana");
+		System.out.println(list);
+		list.set(1, "mango");
+		System.out.println(list);
+				 
+	}
+
+}

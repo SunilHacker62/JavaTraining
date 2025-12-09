@@ -1,0 +1,6 @@
+package Collections;
+
+public class SrrayListInt {
+
+	ArrayList<int> a = new ArrayList<>();
+}

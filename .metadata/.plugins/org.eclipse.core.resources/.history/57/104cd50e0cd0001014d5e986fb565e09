@@ -1,0 +1,12 @@
+package inheritance;
+
+public class Parent {
+	
+	void asthama() {
+		
+		System.out.println("iam having asthama");
+		
+	}
+
+}
+

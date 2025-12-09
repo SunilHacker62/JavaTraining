@@ -1,0 +1,18 @@
+package this_keyword;
+
+public class PassingScope1 {
+	
+	int a;
+	int b;
+	
+	void add (int a, int b) {
+		
+		this.a = a;
+		this.b = b;
+	}
+	
+	void sum () {
+		System.out.println(a+b);
+	}
+
+}

@@ -1,0 +1,19 @@
+package javaIoStream;
+
+import java.io.FileInputStream;
+
+public class FileIpStream {
+	
+	 public static void main(String[] args) {
+	        try {
+	            FileInputStream fw = new FileInputStream("D:/All tutorials/01)-JAVA-(java - data base- spring-hibernate)/1)Core Java/Core/02- Programs/C-Examples/Module 1/01 Core Java/corejavaexamples/iopackage/01ioprograms/src/Hello/c/demo.txt"); // creates file if not exists
+	            fw.write("Hello, this is a sample text written using File IO.\n");
+	            fw.write("Java FileWriter makes writing to files easy.");
+	            fw.close(); // close the stream
+	            System.out.println("Data written to file successfully!");
+	        } 
+	        catch (IOException e) {
+	            System.out.println("Error occurred: " + e.getMessage());
+	        }
+
+}

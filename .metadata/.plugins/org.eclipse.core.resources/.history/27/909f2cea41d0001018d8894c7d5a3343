@@ -1,0 +1,13 @@
+package Interface;
+
+public class InterCls {
+	
+	public void l1() {
+		System.out.println("iam in interface class");
+	}
+	
+	public interface inside {
+		void insideinterface();
+	}
+
+}

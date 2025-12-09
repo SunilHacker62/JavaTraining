@@ -1,0 +1,9 @@
+package Interface;
+
+public class InterfcClass3 implements Interfc1, Interfc2 {
+	
+	public void p1() {
+		System.out.println("Iam Interface 1 Method");
+	}
+
+}

@@ -1,0 +1,9 @@
+package practise;
+
+public class Parent {
+	
+	void name () {
+		System.out.println("enter youe name");
+	}
+
+}
